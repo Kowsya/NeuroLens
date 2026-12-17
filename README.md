@@ -2,7 +2,6 @@
 
 **Advanced AI Core Lab · M.Sc. Artificial Intelligence · Goa University · November 2026**
 
-|---|---|
 | Kowsya Mutkundu | 25P0620007 |
 
 **Live app:** https://neurolens-pcpbqia5gq-el.a.run.app
